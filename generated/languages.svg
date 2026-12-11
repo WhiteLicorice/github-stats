@@ -30,15 +30,15 @@
     <div class="title">Languages by file size</div>
     <div class="rule"></div>
     <div class="rows">
-<div class="row"><span class="name">Assembly</span><span class="track"><span class="fill" style="width:100.0%"></span></span><span class="pct">34.2%</span></div>
-<div class="row"><span class="name">Rust</span><span class="track"><span class="fill" style="width:50.3%"></span></span><span class="pct">17.2%</span></div>
-<div class="row"><span class="name">Python</span><span class="track"><span class="fill" style="width:39.5%"></span></span><span class="pct">13.5%</span></div>
-<div class="row"><span class="name">TypeScript</span><span class="track"><span class="fill" style="width:33.8%"></span></span><span class="pct">11.6%</span></div>
-<div class="row"><span class="name">Kotlin</span><span class="track"><span class="fill" style="width:22.2%"></span></span><span class="pct">7.6%</span></div>
-<div class="row"><span class="name">JavaScript</span><span class="track"><span class="fill" style="width:16.0%"></span></span><span class="pct">5.5%</span></div>
-<div class="row"><span class="name">Dart</span><span class="track"><span class="fill" style="width:9.1%"></span></span><span class="pct">3.1%</span></div>
+<div class="row"><span class="name">Assembly</span><span class="track"><span class="fill" style="width:100.0%"></span></span><span class="pct">33.8%</span></div>
+<div class="row"><span class="name">Rust</span><span class="track"><span class="fill" style="width:50.3%"></span></span><span class="pct">17.0%</span></div>
+<div class="row"><span class="name">Python</span><span class="track"><span class="fill" style="width:39.6%"></span></span><span class="pct">13.4%</span></div>
+<div class="row"><span class="name">TypeScript</span><span class="track"><span class="fill" style="width:34.1%"></span></span><span class="pct">11.5%</span></div>
+<div class="row"><span class="name">Kotlin</span><span class="track"><span class="fill" style="width:22.2%"></span></span><span class="pct">7.5%</span></div>
+<div class="row"><span class="name">JavaScript</span><span class="track"><span class="fill" style="width:16.4%"></span></span><span class="pct">5.5%</span></div>
+<div class="row"><span class="name">Dart</span><span class="track"><span class="fill" style="width:10.9%"></span></span><span class="pct">3.7%</span></div>
 <div class="row"><span class="name">PLpgSQL</span><span class="track"><span class="fill" style="width:7.4%"></span></span><span class="pct">2.5%</span></div>
-<div class="row other"><span class="name">Other (34)</span><span class="track"><span class="fill" style="width:14.0%"></span></span><span class="pct">4.8%</span></div>
+<div class="row other"><span class="name">Other (34)</span><span class="track"><span class="fill" style="width:14.9%"></span></span><span class="pct">5.1%</span></div>
     </div>
   </div>
 </foreignObject>
